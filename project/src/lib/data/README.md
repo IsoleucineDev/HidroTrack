@@ -1,0 +1,9 @@
+# Fuentes cartográficas de HidroTrack
+
+- **Costa e hidrografía regional.** [GSHHG 2.3.7](https://www.soest.hawaii.edu/wessel/gshhg/) de Paul Wessel y Walter H. F. Smith. Recorte local de los archivos de resolución completa con simplificación aproximada de 10 m para la costa. Véase [el aviso de licencia](./GSHHG-LICENSE.txt).
+- **Vías, hidrografía urbana y huellas de edificios.** © [Colaboradores de OpenStreetMap](https://www.openstreetmap.org/copyright), datos bajo ODbL. Recorte local obtenido mediante la API del mapa. La altura se estima con los niveles disponibles en los datos.
+- **Isobata.** Contorno de −200 m extraído de la cuadrícula pública de [GMRT](https://www.gmrt.org/services/gridserverinfo.php) para la zona de Campeche. La isobata se extiende mar adentro y puede quedar fuera de la vista inicial.
+- **Forzantes de pronóstico.** [Open-Meteo](https://open-meteo.com/en/docs/marine-weather-api) entrega una serie horaria por coordenada en modo marino. El mismo valor horario se aplica en todo el dominio. El modo manual funciona con los datos locales.
+- **Datos de escenario.** La capa de drenaje combina el arroyo La Caleta con trayectorias y bloqueos ilustrativos. Las instalaciones, ductos y tomas se muestran como referencias de escenario. El modelo sirve para explorar escenarios y requiere calibración y validación de campo para uso operativo.
+- **Encuadre regional.** Las vistas cubren Campeche, la Sonda y Laguna de Términos. La cuadrícula de concentración y probabilidad cubre el encuadre completo con la misma resolución que el escenario de referencia. En tierra firme, fuera de un drenaje modelado, el foco se trata como un depósito local sin arrastre. [Compendio geográfico de Campeche, INEGI](https://inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/nueva_estruc/889463915973.pdf).
+
